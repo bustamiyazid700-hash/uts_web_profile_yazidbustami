@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yazid Bustami | Cyber Security Enthusiast</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="#home" class="logo">PORTFOLIO<span>.YAZID</span></a>
+        <nav id="navMenu">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#hobbies">Hobbies</a>
+          <a href="#tournaments">Tournaments</a>
+          <a href="#organizations">Organizations</a>
+          <a href="#experience">Education</a>
+          <a href="#research">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Bagian Tombol Aksi di Kanan Navbar -->
+        <div class="nav-right">
+          <a href="#contact" class="nav-button"
+            >Let's Talk <i class="fas fa-arrow-right"></i
+          ></a>
+          <button class="dark-btn" id="darkToggle" aria-label="Ubah tema">
+            🌙 Dark
+          </button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="welcome">WELCOME TO MY PORTFOLIO</span>
+          <h1>Hello, I'm<br /><span>Yazid Bustami</span></h1>
+          <h2>Mahasiswa S1 Teknologi Informasi | NIM 25TF038</h2>
+          <p>
+            Saya adalah mahasiswa Program Studi S1 Teknologi Informasi di
+            Universitas Teknologi Mataram yang memiliki ketertarikan mendalam
+            pada keamanan siber, analisis kerentanan sistem, dan proteksi data
+            digital.
+          </p>
+          <div class="hero-buttons">
+            <a href="#about" class="btn-primary"
+              >Explore My Profile <i class="fas fa-arrow-right"></i
+            ></a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+          </div>
+          <div class="social-links">
+            <a
+              href="https://www.linkedin.com/in/username-kamu"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              href="https://github.com/username-kamu"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/username-kamu"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="image-bg"></div>
+          <img
+            src="assets/image/profil.jpeg"
+            alt="Foto profil Yazid Bustami"
+            onerror="
+              this.style.display = 'none';
+              this.nextElementSibling.style.display = 'grid';
+            "
+          />
+          <div class="photo-placeholder">
+            <i class="fas fa-user-shield"></i
+            ><span>Ganti dengan foto profil</span>
+          </div>
+          <div class="floating-card">
+            <i class="fas fa-shield-alt"></i>
+            <div>
+              <strong>Security Enthusiast</strong>
+              <small>Universitas Teknologi Mataram</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span>ABOUT ME</span>
+          <h2>Discover My <strong>Profile</strong></h2>
+          <p>
+            Mengenal lebih dekat latar belakang, minat, dan fokus keahlian saya
+            di bidang keamanan siber.
+          </p>
+        </div>
+        <div class="about-grid">
+          <div class="about-info">
+            <h3>Fokus pada pengamanan sistem dan mitigasi ancaman digital.</h3>
+            <p>
+              Sebagai mahasiswa S1 Teknologi Informasi di Universitas Teknologi
+              Mataram, saya mendedikasikan diri untuk memahami cara kerja sistem
+              komputer, celah kerentanan, serta metode pertahanan terhadap
+              serangan siber yang terus berkembang.
+            </p>
+            <p>
+              Saya aktif mempelajari konsep dasar keamanan jaringan,
+              kriptografi, dan praktik pengujian keamanan (<em
+                >ethical hacking</em
+              >) untuk membangun sistem yang lebih tangguh dan aman.
+            </p>
+            <a
+              href="assets/cv/CV-Yazid-Bustami.pdf"
+              download="CV-Yazid-Bustami.pdf"
+              class="btn-primary"
+              >Download CV <i class="fas fa-download"></i
+            ></a>
+          </div>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-user"></i>
+              <div>
+                <small>Nama Lengkap</small><strong>Yazid Bustami</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-id-card"></i>
+              <div><small>NIM</small><strong>25TF038</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-university"></i>
+              <div>
+                <small>Kampus</small
+                ><strong>Universitas Teknologi Mataram</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <small>Lokasi</small><strong>Mataram, NTB, Indonesia</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <small>Email</small><strong>bustamiyazid328@gmail.com</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-shield-alt"></i>
+              <div>
+                <small>Minat Utama</small
+                ><strong>Cyber Security & Networking</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY EXPERTISE</span>
+          <h2>Security <strong>Skills</strong></h2>
+          <p>Kompetensi dan pemahaman teknis di bidang keamanan informasi.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <i class="fas fa-network-wired"></i>
+            <h3>Network Security</h3>
+            <p>
+              Pemahaman konsep firewall, VPN, analisis lalu lintas jaringan, dan
+              protokol keamanan komunikasi data.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-bug"></i>
+            <h3>Vulnerability Assessment</h3>
+            <p>
+              Mempelajari teknik identifikasi celah keamanan pada aplikasi web
+              dan infrastruktur jaringan.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-key"></i>
+            <h3>Cryptography Basics</h3>
+            <p>
+              Penerapan algoritma enkripsi dasar untuk mengamankan data rahasia
+              dan integritas informasi.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-linux"></i>
+            <h3>Linux & System Administration</h3>
+            <p>
+              Penggunaan sistem operasi berbasis Linux untuk manajemen server,
+              permission, dan analisis sistem.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section hobbies" id="hobbies">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY PASSION</span>
+          <h2>Hobi & <strong>Aktivitas</strong></h2>
+          <p>
+            Aktivitas favorit di luar kegiatan perkuliahan dan belajar keamanan
+            siber.
+          </p>
+        </div>
+        <div class="media-grid">
+          <article class="media-card">
+            <div class="media-photo">
+              <img
+                src="assets/image/ml.jpeg"
+                alt="Hobi bermain Mobile Legends"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="media-fallback">
+                <i class="fas fa-gamepad"></i>
+                <small>Ganti: assets/image/ml.jpeg</small>
+              </div>
+            </div>
+            <div class="media-body">
+              <span class="media-tag">ESPORTS & GAMING</span>
+              <h3>Mobile Legends</h3>
+              <p>
+                Melatih komunikasi tim, strategi rotasi, dan pengambilan
+                keputusan cepat bersama teman.
+              </p>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-photo">
+              <img
+                src="assets/image/futsal.jpeg"
+                alt="Hobi bermain Futsal"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="media-fallback">
+                <i class="fas fa-futbol"></i>
+                <small>Ganti: assets/image/futsal.jpeg</small>
+              </div>
+            </div>
+            <div class="media-body">
+              <span class="media-tag">OLAHRAGA TIM</span>
+              <h3>Futsal</h3>
+              <p>
+                Menjaga kebugaran fisik, kekompakan lapangan, dan refleks dalam
+                permainan ruang terbatas.
+              </p>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-photo">
+              <img
+                src="assets/image/minsoc.jpeg"
+                alt="Hobi bermain Mini Soccer"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="media-fallback">
+                <i class="fas fa-running"></i>
+                <small>Ganti: assets/image/minsoc.jpeg</small>
+              </div>
+            </div>
+            <div class="media-body">
+              <span class="media-tag">OLAHRAGA OUTDOOR</span>
+              <h3>Mini Soccer</h3>
+              <p>
+                Bermain mini soccer untuk melatih stamina, kerja sama tim, dan
+                rekreasi sehat bersama rekan.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tournaments" id="tournaments">
+      <div class="container">
+        <div class="section-heading">
+          <span>COMPETITION HISTORY</span>
+          <h2>Riwayat <strong>Turnamen</strong></h2>
+          <p>
+            Perjalanan turnamen yang pernah diikuti mulai dari pertama kali
+            sampai sekarang.
+          </p>
+        </div>
+        <div class="media-grid">
+          <article class="media-card">
+            <div class="media-photo">
+              <img
+                src="assets/image/turnamen1.jpeg"
+                alt="Turnamen pertama yang diikuti"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="media-fallback">
+                <i class="fas fa-trophy"></i>
+                <small>Ganti: assets/image/turnamen1.jpeg</small>
+              </div>
+            </div>
+            <div class="media-body">
+              <span class="media-tag">TURNAMEN PERTAMA • AWAL</span>
+              <h3>OPEN TOURNAMENT FUTSAL LANGKO CUP 2023</h3>
+              <p>
+                Turnamen perdana yang diikuti. OPEN TOURNAMENT FUTSAL LANGKO CUP
+                2023, Menjadi pengalaman pertama mengikuti turnamen futsal pada
+                turnamen ini tim saya kalah di babak 16 besar
+              </p>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-photo">
+              <img
+                src="assets/image/turnamen2.jpeg"
+                alt="Turnamen lanjutan yang diikuti"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="media-fallback">
+                <i class="fas fa-medal"></i>
+                <small>Ganti: assets/image/turnamen2.jpeg</small>
+              </div>
+            </div>
+            <div class="media-body">
+              <span class="media-tag">TURNAMEN LANJUTAN • PERTENGAHAN</span>
+              <h3>TURNAMENT FUTSAL UNIQHBA OLYMPIC 2025</h3>
+              <p>
+                Turnamen berikutnya yaitu TURNAMENT FUTSAL UNIQHBA OLYMPIC 2025
+                yang diadakan oleh Universitas Qomarul Huda Bagu. Pada turnamen
+                ini tim saya mendapatkan juara 2
+              </p>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-photo">
+              <img
+                src="assets/image/turnamen3.jpeg"
+                alt="Turnamen terbaru yang diikuti"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="media-fallback">
+                <i class="fas fa-award"></i>
+                <small>Ganti: assets/image/turnamen3.jpeg</small>
+              </div>
+            </div>
+            <div class="media-body">
+              <span class="media-tag">TURNAMEN TERBARU • SEKARANG</span>
+              <h3>EUPHORIA CUP MANAJEMEN DAKWAH FUTSAL TOURNAMENT</h3>
+              <p>
+                Turnamen paling baru yang diikuti adalah EUPHORIA CUP MANAJEMEN
+                DAKWAH FUTSAL TOURNAMENT yang diadakan oleh UIN Mataram.
+                sayangnya langkah kita harus terhenti di babak 8 besar, momen
+                paling berkesan saya pada turnamen ini adalah berhasil
+                menggagalkan pinalti dan membawa tim ke babak 8 besar
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section organizations" id="organizations">
+      <div class="container">
+        <div class="section-heading">
+          <span>COMMUNITY & LEADERSHIP</span>
+          <h2>Organisasi <strong>Kampus & Desa</strong></h2>
+          <p>
+            Keaktifan berorganisasi di lingkungan kampus dan masyarakat desa
+            tempat tinggal.
+          </p>
+        </div>
+        <div class="org-grid">
+          <article class="media-card">
+            <div class="media-photo">
+              <img
+                src="assets/image/ukm.jpeg"
+                alt="Organisasi di kampus"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="media-fallback">
+                <i class="fas fa-university"></i>
+                <small>Ganti: assets/image/ukm.jpeg</small>
+              </div>
+            </div>
+            <div class="media-body">
+              <span class="media-tag">ORGANISASI KAMPUS</span>
+              <h3>UKM Olahraga — Futsal</h3>
+              <p>
+                Aktif mengikuti Unit Kegiatan Mahasiswa bidang olahraga cabang
+                futsal di Universitas Teknologi Mataram untuk menyalurkan minat
+                olahraga, melatih kekompakan tim, serta menjaga kebugaran di
+                sela kegiatan perkuliahan.
+              </p>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-photo">
+              <img
+                src="assets/image/remaja.jpeg"
+                alt="Organisasi di desa tempat tinggal"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="media-fallback">
+                <i class="fas fa-users"></i>
+                <small>Ganti: assets/image/remaja.jpeg</small>
+              </div>
+            </div>
+            <div class="media-body">
+              <span class="media-tag">ORGANISASI DESA</span>
+              <h3>Remaja Masjid Nurul Huda</h3>
+              <p>
+                Bergabung dalam organisasi kepemudaan Remaja Masjid Nurul Huda
+                di Desa Bagik Polak, Kecamatan Labuapi, Kabupaten Lombok Barat,
+                dengan berperan dalam kegiatan sosial, keagamaan, dan
+                kebersamaan masyarakat setempat.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY JOURNEY</span>
+          <h2>Education & <strong>Experience</strong></h2>
+          <p>Riwayat pendidikan dan pengembangan diri di bidang IT.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">Sekarang</span>
+            <h3>S1 Teknologi Informasi</h3>
+            <h4>Universitas Teknologi Mataram</h4>
+            <p>
+              Menempuh studi sarjana dengan konsentrasi khusus pada pemahaman
+              arsitektur sistem, jaringan, dan keamanan siber.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Pengembangan Diri</span>
+            <h3>Self-Taught Security Learning</h3>
+            <h4>Online Platform & Lab Praktikum</h4>
+            <p>
+              Melakukan latihan mandiri terkait keamanan jaringan, dasar-dasar
+              <em>penetration testing</em>, dan analisis insiden keamanan.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">Sebelumnya</span>
+            <h3>
+              Pendidikan Menengah (SMK) di SMKS DARUL QUR'AN BENGKEL Mengambil
+              Jurusan RPL (REKAYASA PERANGKAT LUNAK)
+            </h3>
+            <h4>Mataram, Nusa Tenggara Barat</h4>
+            <p>
+              Menyelesaikan pendidikan dasar teknologi sebelum mendalami ilmu
+              komputer di perguruan tinggi.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section research" id="research">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY WORK</span>
+          <h2>Security <strong>Projects</strong></h2>
+          <p>
+            Simulasi proyek dan studi kasus keamanan siber yang pernah
+            dipelajari.
+          </p>
+        </div>
+        <div class="research-grid">
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-lock"></i></div>
+            <span>NETWORK SECURITY</span>
+            <h3>Simulasi Keamanan Jaringan Lokal</h3>
+            <p>
+              Konfigurasi router, implementasi akses kontrol, dan pengujian
+              aturan firewall dasar.
+            </p>
+            <a href="#home">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-search"></i></div>
+            <span>ANALYSIS</span>
+            <h3>Analisis Log & Traffic Jaringan</h3>
+            <p>
+              Pengamatan lalu lintas data menggunakan Wireshark untuk mendeteksi
+              anomali jaringan.
+            </p>
+            <a href="#home">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card">
+            <div class="research-icon"><i class="fas fa-laptop-code"></i></div>
+            <span>WEB SECURITY</span>
+            <h3>Mitigasi Celah Keamanan Web Dasar</h3>
+            <p>
+              Studi kasus pencegahan kerentanan umum pada aplikasi berbasis web
+              sederhana.
+            </p>
+            <a href="#home">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <span>GET IN TOUCH</span>
+          <h2>Let's Connect & Secure The Future</h2>
+          <p>
+            Terbuka untuk diskusi seputar teknologi, keamanan siber, atau
+            kolaborasi proyek akademik.
+          </p>
+          <a href="https://wa.me/qr/R3AOWAHOJXAPN1" class="btn-primary"
+            >Contact Me <i class="fas fa-paper-plane"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <a href="#home" class="logo">PORTFOLIO<span>.YAZID</span></a>
+        <p>© 2026 Yazid Bustami. All Rights Reserved.</p>
+        <div class="footer-social">
+          <a
+            href="https://www.linkedin.com/in/username-kamu"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a
+            href="https://github.com/username-kamu"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/username-kamu"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
